@@ -1,3 +1,5 @@
+> **Archived:** This repository is archived and no longer actively maintained.
+
 # **NFL Players Tweet/Performance Analysis**
 
 ## Project Description
